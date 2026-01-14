@@ -1,0 +1,303 @@
+{
+  "users": [
+    {
+      "user_id": 101,
+      "email": "alex.petrov@example.com",
+      "name": "Алексей Петров",
+      "plan": "free",
+      "account_status": "active",
+      "registration_date": "2024-01-15",
+      "last_login": "2024-10-25T14:30:00Z",
+      "failed_login_attempts_last_hour": 3,
+      "last_login_error": "Invalid Token",
+      "active_tokens": 2,
+      "api_requests_this_month": 850,
+      "monthly_limit": 1000,
+      "open_tickets": [
+        {
+          "ticket_id": "TKT-2024-001",
+          "subject": "Проблема с авторизацией API",
+          "status": "open",
+          "created_at": "2024-10-24T09:15:00Z",
+          "last_updated": "2024-10-25T10:30:00Z"
+        }
+      ]
+    },
+    {
+      "user_id": 102,
+      "email": "maria.ivanova@company.ru",
+      "name": "Мария Иванова",
+      "plan": "pro",
+      "account_status": "active",
+      "registration_date": "2023-11-20",
+      "last_login": "2024-10-26T08:45:00Z",
+      "failed_login_attempts_last_hour": 0,
+      "last_login_error": null,
+      "active_tokens": 1,
+      "api_requests_this_month": 24500,
+      "monthly_limit": 100000,
+      "open_tickets": []
+    },
+    {
+      "user_id": 103,
+      "email": "sergey.smirnov@gmail.com",
+      "name": "Сергей Смирнов",
+      "plan": "basic",
+      "account_status": "payment_pending",
+      "registration_date": "2024-03-10",
+      "last_login": "2024-10-20T16:20:00Z",
+      "failed_login_attempts_last_hour": 1,
+      "last_login_error": "Rate Limit Exceeded",
+      "active_tokens": 3,
+      "api_requests_this_month": 9500,
+      "monthly_limit": 10000,
+      "open_tickets": [
+        {
+          "ticket_id": "TKT-2024-045",
+          "subject": "Вопрос по увеличению лимитов",
+          "status": "in_progress",
+          "created_at": "2024-10-22T11:00:00Z",
+          "last_updated": "2024-10-24T15:45:00Z"
+        }
+      ]
+    },
+    {
+      "user_id": 104,
+      "email": "anna.kuznetsova@startup.io",
+      "name": "Анна Кузнецова",
+      "plan": "free",
+      "account_status": "suspended",
+      "registration_date": "2024-02-28",
+      "last_login": "2024-10-15T12:10:00Z",
+      "failed_login_attempts_last_hour": 5,
+      "last_login_error": "Account Suspended",
+      "active_tokens": 0,
+      "api_requests_this_month": 0,
+      "monthly_limit": 1000,
+      "open_tickets": [
+        {
+          "ticket_id": "TKT-2024-078",
+          "subject": "Аккаунт заблокирован",
+          "status": "open",
+          "created_at": "2024-10-16T09:30:00Z",
+          "last_updated": "2024-10-16T09:30:00Z"
+        }
+      ]
+    },
+    {
+      "user_id": 105,
+      "email": "dmitry.volkov@business.com",
+      "name": "Дмитрий Волков",
+      "plan": "enterprise",
+      "account_status": "active",
+      "registration_date": "2022-08-05",
+      "last_login": "2024-10-26T10:15:00Z",
+      "failed_login_attempts_last_hour": 0,
+      "last_login_error": null,
+      "active_tokens": 5,
+      "api_requests_this_month": 125000,
+      "monthly_limit": 500000,
+      "open_tickets": []
+    },
+    {
+      "user_id": 106,
+      "email": "olga.nikitina@edu.ru",
+      "name": "Ольга Никитина",
+      "plan": "free",
+      "account_status": "active",
+      "registration_date": "2024-09-01",
+      "last_login": "2024-10-25T19:40:00Z",
+      "failed_login_attempts_last_hour": 0,
+      "last_login_error": null,
+      "active_tokens": 1,
+      "api_requests_this_month": 150,
+      "monthly_limit": 1000,
+      "open_tickets": []
+    },
+    {
+      "user_id": 107,
+      "email": "ivan.fedorov@agency.pro",
+      "name": "Иван Федоров",
+      "plan": "pro",
+      "account_status": "active",
+      "registration_date": "2023-12-12",
+      "last_login": "2024-10-26T07:30:00Z",
+      "failed_login_attempts_last_hour": 2,
+      "last_login_error": "Invalid Token",
+      "active_tokens": 2,
+      "api_requests_this_month": 32500,
+      "monthly_limit": 100000,
+      "open_tickets": [
+        {
+          "ticket_id": "TKT-2024-092",
+          "subject": "Проблема с вебхуками",
+          "status": "open",
+          "created_at": "2024-10-25T14:20:00Z",
+          "last_updated": "2024-10-26T08:10:00Z"
+        }
+      ]
+    },
+    {
+      "user_id": 108,
+      "email": "ekaterina.morozova@shop.ru",
+      "name": "Екатерина Морозова",
+      "plan": "basic",
+      "account_status": "active",
+      "registration_date": "2024-04-18",
+      "last_login": "2024-10-24T22:15:00Z",
+      "failed_login_attempts_last_hour": 0,
+      "last_login_error": null,
+      "active_tokens": 1,
+      "api_requests_this_month": 5200,
+      "monthly_limit": 10000,
+      "open_tickets": []
+    },
+    {
+      "user_id": 109,
+      "email": "maxim.orlov@dev.com",
+      "name": "Максим Орлов",
+      "plan": "free",
+      "account_status": "active",
+      "registration_date": "2024-10-10",
+      "last_login": "2024-10-26T09:05:00Z",
+      "failed_login_attempts_last_hour": 8,
+      "last_login_error": "Invalid Token",
+      "active_tokens": 3,
+      "api_requests_this_month": 990,
+      "monthly_limit": 1000,
+      "open_tickets": [
+        {
+          "ticket_id": "TKT-2024-101",
+          "subject": "Срочно! Не работает авторизация",
+          "status": "high_priority",
+          "created_at": "2024-10-26T09:00:00Z",
+          "last_updated": "2024-10-26T09:10:00Z"
+        }
+      ]
+    },
+    {
+      "user_id": 110,
+      "email": "natalia.sokolova@corp.org",
+      "name": "Наталья Соколова",
+      "plan": "enterprise",
+      "account_status": "active",
+      "registration_date": "2021-11-30",
+      "last_login": "2024-10-25T17:50:00Z",
+      "failed_login_attempts_last_hour": 0,
+      "last_login_error": null,
+      "active_tokens": 8,
+      "api_requests_this_month": 280000,
+      "monthly_limit": 1000000,
+      "open_tickets": []
+    },
+    {
+      "user_id": 111,
+      "email": "artem.belyaev@test.io",
+      "name": "Артем Беляев",
+      "plan": "free",
+      "account_status": "trial",
+      "registration_date": "2024-10-20",
+      "last_login": "2024-10-26T11:20:00Z",
+      "failed_login_attempts_last_hour": 0,
+      "last_login_error": null,
+      "active_tokens": 1,
+      "api_requests_this_month": 45,
+      "monthly_limit": "unlimited (trial)",
+      "open_tickets": []
+    },
+    {
+      "user_id": 112,
+      "email": "victoria.kozlova@service.com",
+      "name": "Виктория Козлова",
+      "plan": "pro",
+      "account_status": "active",
+      "registration_date": "2023-09-05",
+      "last_login": "2024-10-23T13:40:00Z",
+      "failed_login_attempts_last_hour": 1,
+      "last_login_error": "Rate Limit Exceeded",
+      "active_tokens": 2,
+      "api_requests_this_month": 99500,
+      "monthly_limit": 100000,
+      "open_tickets": [
+        {
+          "ticket_id": "TKT-2024-087",
+          "subject": "Приближаюсь к лимиту запросов",
+          "status": "in_progress",
+          "created_at": "2024-10-23T14:00:00Z",
+          "last_updated": "2024-10-24T11:30:00Z"
+        }
+      ]
+    },
+    {
+      "user_id": 113,
+      "email": "pavel.novikov@freelance.ru",
+      "name": "Павел Новиков",
+      "plan": "basic",
+      "account_status": "payment_overdue",
+      "registration_date": "2024-05-22",
+      "last_login": "2024-10-18T20:05:00Z",
+      "failed_login_attempts_last_hour": 4,
+      "last_login_error": "Payment Required",
+      "active_tokens": 0,
+      "api_requests_this_month": 0,
+      "monthly_limit": 10000,
+      "open_tickets": [
+        {
+          "ticket_id": "TKT-2024-095",
+          "subject": "Не могу войти в аккаунт",
+          "status": "open",
+          "created_at": "2024-10-19T08:45:00Z",
+          "last_updated": "2024-10-19T08:45:00Z"
+        }
+      ]
+    },
+    {
+      "user_id": 114,
+      "email": "elena.vorobeva@startup.tech",
+      "name": "Елена Воробьева",
+      "plan": "free",
+      "account_status": "active",
+      "registration_date": "2024-08-14",
+      "last_login": "2024-10-26T12:00:00Z",
+      "failed_login_attempts_last_hour": 0,
+      "last_login_error": null,
+      "active_tokens": 1,
+      "api_requests_this_month": 320,
+      "monthly_limit": 1000,
+      "open_tickets": []
+    },
+    {
+      "user_id": 115,
+      "email": "mikhail.efremov@enterprise.global",
+      "name": "Михаил Ефремов",
+      "plan": "enterprise",
+      "account_status": "active",
+      "registration_date": "2020-06-30",
+      "last_login": "2024-10-25T23:30:00Z",
+      "failed_login_attempts_last_hour": 0,
+      "last_login_error": null,
+      "active_tokens": 12,
+      "api_requests_this_month": 750000,
+      "monthly_limit": 2000000,
+      "open_tickets": [
+        {
+          "ticket_id": "TKT-2024-099",
+          "subject": "Запрос на кастомную интеграцию",
+          "status": "pending_review",
+          "created_at": "2024-10-24T16:45:00Z",
+          "last_updated": "2024-10-25T10:15:00Z"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "total_users": 15,
+    "last_updated": "2024-10-26T12:00:00Z",
+    "plan_distribution": {
+      "free": 6,
+      "basic": 3,
+      "pro": 3,
+      "enterprise": 3
+    }
+  }
+}
